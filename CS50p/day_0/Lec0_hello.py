@@ -53,3 +53,19 @@ def hello(to="world"):
 
 
 main()
+
+
+
+######################################
+# WHAT NOT TO DO:
+
+def main():
+    name = input("What's your name? ")
+    hello()    
+
+
+def hello():
+    print("hello", name)
+
+
+main()
