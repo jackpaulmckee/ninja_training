@@ -1,0 +1,15 @@
+commands_docker
+
+docker build
+docker push
+docker pull
+docker run
+
+
+
+
+here's some things i'm interested in working on. Are these topics too broad and ambitious for me doing this quick AI foundations course? Should i think of something that fits better with the context of this course?
+
+1) learn how to build personal applications for myself. One application that i've always wanted to have is a personalized finance app. I want to be able to track my expenses with precision accross all of my financial interfaces
+2) carve out potential ways that i can use my skills, and my more developed skills over the next few years to make money in addition to my full time employment
+3) i could be interested to try anything and everything that would allow me to make money using AI. Is it possible to create a money making operation that will run and generate me profit while I am sleeping and while I am working?

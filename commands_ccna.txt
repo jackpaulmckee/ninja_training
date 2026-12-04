@@ -9,12 +9,22 @@ do
 enable
 configure terminal
 copy running-config startup-config
+no shutdown
 
 
-++++++ROUTER+++++
+++++++ROUTER+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 show ip interface brief
 show interfaces description
+show interfaces <g0/0>
+show ip route
+show running-config | include ip route
+show ip arp
+show ipv6 interface brief
+
+
+
 interface <g0/0>
+show interfaces <g0/0>
 ip address <ip_address> <subnet_mask>
 description <description>
 shutdown
@@ -25,11 +35,60 @@ show running-config | include ip route
 interface <g0/0.10>
 encapsulation dot1q 10
 show ip arp
+encapsulation dot1q <vlan_id> native 
+no interface <g0/1>
+default interface <g0/1>
+traceroute <ip_address>
+
+router ospf <id>
+network <network_ip_address> <wildcard_mask> area <ospf_area_#>
 
 
 
-++++++SWITCH++++++++++
+ipv6 unicast-routing
+ipv6 address <ipv6_address>/<netmask>
+show ipv6 interface brief
+
+
+show cdp
+show cdp traffic
+show cdp interface
+show cdp neighbors
+show cdp neighbors detail
+show cdp entry <neighbor_hostname>
+
+
+
+show clock
+show calendar
+show clock detail
+clock timezone <zone_abbreviation> <hour_diff_between_zone_and_UTC>
+
+
+ntp server <ip_address>
+ntp update-calendar
+ntp source <interface_name>
+show ntp associations
+show ntp status
+
+
+logging <syslog_server_ip_address>
+logging trap <severity>
+
+show ip nat translations
+
+
+
+++++++SWITCH+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 show interfaces status
+show interfaces <f0/1>
+show vlan brief
+show interfaces trunk
+show mac address-table
+
+
+
+
 speed <100>
 duplex <full>
 interface range <f0/3 - 8>
@@ -46,6 +105,27 @@ show interfaces trunk
 switchport trunk allowed vlan ?
 switchport trunk native vlan <#>
 show mac address-table
+default interface <g0/1>
+ip routing
+no switchport (configures the interface as a layer 3 routed port, not a layer 2 switchport)
+interface vlan<#>
+ip address <ip_address> <subnet_mask>
+show spanning-tree
+show spanning-tree vlan <x>
+show spanning-tree detail
+show spanning-tree summary
+
+
+show etherchannel load-balance
+port-channel load-balance src-dst-mac
+channel-group <1> mode ?
+show etherchannel summary
+show etherchannel port-channel
+
+
+ip route <ip_address> <net_mask> <next_hop_ip> <AD>
+
+
 
 
 
@@ -58,3 +138,7 @@ Windows Command Prompt
 =========================================
 
 
+ipconfig /all
+ipconfig /displaydns
+tracert <ip_address>
+nslookup <host_name>
