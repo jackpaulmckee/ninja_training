@@ -1,0 +1,85 @@
+students = ["Hermione", "Harry", "Ron"] 
+
+print(students[1])
+print(students[2])
+print(students[3])
+
+
+####################################
+
+
+for student in students:
+    print(student)
+
+
+##################################
+
+
+
+for i in range(len(students)):
+    print(students[i])
+
+
+##################################
+
+
+
+for i in range(len(students)):
+    print(i + 1, students[i])
+
+
+##################################
+
+
+
+students = ["Hermione", "Harry", "Ron", "Draco"] 
+houses = ["Gryffindor", "Gryffindor, Gryffindor, Slytherin"]
+
+
+#################################
+
+students = {"Hermione": "Gryffindor", "Harry": "Gryffindor", "Ron": "Gryffindor", "Draco": "Slytherin"}
+
+
+
+#################################
+
+students = {
+    "Hermione": "Gryffindor",
+    "Harry": "Gryffindor",
+    "Ron": "Gryffindor",
+    "Draco": "Slytherin", 
+}
+
+print(students["Hermione"])
+print(students["Harry"])
+print(students["Ron"])
+print(students["Draco"])
+
+
+
+#################################
+
+students = {
+    "Hermione": "Gryffindor",
+    "Harry": "Gryffindor",
+    "Ron": "Gryffindor",
+    "Draco": "Slytherin", 
+}
+
+for student in students():
+    print(student)
+
+
+
+#################################
+
+students = {
+    "Hermione": "Gryffindor",
+    "Harry": "Gryffindor",
+    "Ron": "Gryffindor",
+    "Draco": "Slytherin", 
+}
+
+for student in students():
+    print(student, students[student], sep=", ")

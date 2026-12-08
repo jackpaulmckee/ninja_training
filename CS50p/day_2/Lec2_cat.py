@@ -22,9 +22,45 @@ for i in range(3):
 
 #####################
 
-While True:
+while True:
     n = int(input("what's n? "))
-    if n < 0;
+    if n < 0:
         continue
     else:
         break
+
+
+####################
+
+
+while True:
+    n = int(input("What's n? "))
+    if n > 0:
+        break
+
+for i in range(n):
+    print("Meaow")
+
+
+######################
+
+
+def main():
+    number = get_number()
+    meow(n)
+
+def get_number():
+    while True:
+        n = int(input("What's n? "))
+        if n > 0:
+            break
+    return n
+
+def meow(n):
+    for i in range(n):
+        print("Meow")
+
+main()
+
+
+
