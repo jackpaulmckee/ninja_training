@@ -1,0 +1,12 @@
+rhcsa notes
+
+regular expressions: a sequence of special characters that defines a highly advanced search pattern of text; its like find (ctrl+f) but with superpowers
+  - always put your regex between single quotes
+  - dont confuse regex with globbing
+    - globbing (shell wildcards to search file names
+    - regex (inside the file name?)
+
+
+what is the difference between regex, grep, grep -E, find, globbing
+
+https://www.youtube.com/watch?v=rhzKDrUiJVk
