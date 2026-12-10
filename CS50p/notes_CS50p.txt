@@ -1,0 +1,64 @@
+
+=== CS50p Notes ===
+
+
+
+Every language comes with a predetermined set of functions
+
+Function - an action or a verb that lets you do something in the program
+
+Argument - an input to a function that influences the functions behavior
+
+Side effect - 
+
+Bug - a mistake in a program
+
+Retrun value
+
+Variable - a place to store a value in the computer’s memory
+
+= assignment operator
+
+- takes the value from the right of the = and assigns it to the variable on the left of the =
+
+comments - notes to yourself in your code
+
+parameters - the category of input that you could pass into the function
+
+arguments - the actual value that you are inputting into the function
+
+positional parameters vs named parameters
+
+\ is used for an escape character
+
+f string (called a format string) contain f and { } see below:
+
+print(f”hello, {name}”)
+
+interactive mode in python
+
+nesting functions vs methods
+
+when you see square brackets in documentation, you’re about to see something optional
+
+Flow control - the ability for you and your code to control the flow of the program
+
+a function can be (empty of parameters or parameterized)
+
+Pythonic - syntax structures that contain concepts that are unique to python, and that also are generally preferred by the developer community
+
+
+
+docs.python.org/3/library/functions.html#print
+
+docs.python.org/3/library/stdtypes.html#string-methods
+
+docs.python.org/3/library/functions.html#round
+
+
+
+
+Syntax Error
+Value Error
+
+Try and do something, Except if something goes wrong do a different thing
