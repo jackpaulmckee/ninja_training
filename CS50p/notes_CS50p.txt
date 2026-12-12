@@ -63,3 +63,5 @@ Value Error
 Name Error
 
 Try and do something, Except if something goes wrong do a different thing
+
+return can return a value but also break out of a loop
