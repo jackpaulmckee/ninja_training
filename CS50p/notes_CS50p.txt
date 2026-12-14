@@ -65,3 +65,26 @@ Name Error
 Try and do something, Except if something goes wrong do a different thing
 
 return can return a value but also break out of a loop
+
+call - to use a function
+caller - a function that is using another function
+callee - a function that is getting called by another function
+
+module - a library that typically has one or more functions or other features built in 
+
+
+import <module> - python loads the module at runtime and gives your program access to the module
+
+
+Library
+│
+├── Package A
+│   ├── Module 1 (.py)
+│   │   ├── Function
+│   │   ├── Function
+│   │   └── Class
+│   └── Module 2 (.py)
+│
+└── Package B
+    ├── Module 3 (.py)
+    └── Module 4 (.py)
