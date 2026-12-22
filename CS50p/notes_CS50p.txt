@@ -100,3 +100,16 @@ Unit test - a test of an individual unit of your program. Typically a test for a
 
 
 docs.pytest.org
+
+
+it is generally good practice to break your code into smaller, more amount of functions
+it is good practice, before and while you write your code, to consider how to make your code easily testable
+
+
+"when an error gets raised"
+
+
+
+
+vocab:
+- behoove
