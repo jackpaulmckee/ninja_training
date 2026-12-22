@@ -94,3 +94,6 @@ Library
 command line arguments
 
 slice of a list
+
+
+Unit test - a test of an individual unit of your program. Typically a test for a function
